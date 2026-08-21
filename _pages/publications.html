@@ -31,7 +31,7 @@ author_profile: true
         <h3 class="publication-year">{{ post_year }}</h3>
         {% assign year_shown = post_year %}
       {% endif %}
-      {% include archive-single.html %}
+      {% include archive-single.html hide_year=true %}
     {% endfor %}
   {% endfor %}
 {% else %}
