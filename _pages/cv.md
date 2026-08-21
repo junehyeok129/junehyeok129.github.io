@@ -25,7 +25,14 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
+Teaching
+======
+Teaching Assistant, Department of Artificial Intelligence, Chung-Ang University
+* Spring 2026, Basic Programming
+* Fall 2025, Mobile Programming
+* Spring 2025, Heuristic Algorithms
+
 Service
 ======
-* Reviewer, ACL 2025 Student Research Workshop
 * Program Committee/Reviewer, AAAI 2026
+* Reviewer, ACL 2025 Student Research Workshop
