@@ -18,7 +18,7 @@ B.S. in Department of Artificial Intelligence
 *March 2023 – February 2026*
 
 ## News
-
+- **2026.08** — Three papers accepted to **EMNLP 2026 (2Main, 1Findings)**.
 - **2026.04** — One paper accepted to **ICML 2026**.
 - **2026.04** — One paper accepted to **ACL 2026 Findings**.
 - **2025.08** — One paper accepted to **EMNLP 2025 Main**.
