@@ -32,7 +32,7 @@ Research Assistant<br>
 *March 2026 – August 2026*
 
 ## News
-- **2026.10** — Three papers accepted to **EACL 2027** (3 Findings).
+- **2026.11** — Three papers accepted to **EACL 2027** (3 Findings).
 - **2026.09** — Our paper on role-playing agents was selected for an **Oral presentation at EMNLP 2026**.
 - **2026.08** — Three papers accepted to **EMNLP 2026** (2 Main, 1 Findings).
 - **2026.04** — One paper accepted to **ICML 2026**.
