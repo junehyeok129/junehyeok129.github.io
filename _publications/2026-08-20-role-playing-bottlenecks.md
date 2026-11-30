@@ -7,6 +7,7 @@ redirect_from:
   - /publication/2026-01-08-fame-fades
 date: 2026-08-20
 venue: 'EMNLP 2026 Main'
+presentation: 'Oral'
 paperurl: 'https://arxiv.org/abs/2601.04716'
 authors: 'Yonghyun Jun*, <b>Junhyuk Choi*</b>, Jeonghyun Park, Jihyeong Park, Nicole Geumheon Liu, Hwanhee Lee'
 ---
