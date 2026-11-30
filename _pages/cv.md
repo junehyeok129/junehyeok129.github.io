@@ -67,4 +67,4 @@ Teaching Assistant, Department of Artificial Intelligence, Chung-Ang University
 
 Service
 ======
-* Reviewer, AAAI 2027, ICLR 2027, ARR, ICML 2026, AAAI 2026, ACL 2025 Student Research Workshop
+* Reviewer, AAAI 2027, ICLR 2027, ARR, AAAI 2026, ACL 2025 Student Research Workshop
