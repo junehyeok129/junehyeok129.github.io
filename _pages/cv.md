@@ -13,6 +13,10 @@ Education
 ======
 * B.S. in Artificial Intelligence, Chung-Ang University, Seoul, Republic of Korea, 2023–2026
 
+Experience
+======
+* Visiting Research Scientist, KIST Europe, November–December 2026
+
 Projects
 ======
 * LLM-based Agent Modeling (with ThingsFlow, a subsidiary of Krafton)

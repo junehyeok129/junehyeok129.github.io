@@ -26,7 +26,11 @@ author_profile: true
         <h2>{{ category[1].title }}</h2><hr />
         {% assign title_shown = true %}
       {% endunless %}
-      {% assign post_year = post.date | default: "1900-01-01" | date: "%Y" %}
+      {% if post.publication_year %}
+        {% assign post_year = post.publication_year | append: "" %}
+      {% else %}
+        {% assign post_year = post.date | default: "1900-01-01" | date: "%Y" %}
+      {% endif %}
       {% if post_year != year_shown %}
         <h3 class="publication-year">{{ post_year }}</h3>
         {% assign year_shown = post_year %}
