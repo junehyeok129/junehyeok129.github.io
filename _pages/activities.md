@@ -23,5 +23,6 @@ Department of Artificial Intelligence, Chung-Ang University
 
 ## Academic Service
 
+* **2026** Reviewer, ICML 2026
 * **2026** Program Committee / Reviewer, AAAI 2026
 * **2025** Reviewer, ACL 2025 Student Research Workshop
