@@ -19,7 +19,7 @@ B.S. in Department of Artificial Intelligence
 
 ## Experience
 
-**KIST Europe**<br>
+**KIST Europe (Korea Institute of Science and Technology)**<br>
 Visiting Research Scientist<br>
 *November 2026 – December 2026*
 

@@ -15,7 +15,7 @@ Education
 
 Experience
 ======
-* Visiting Research Scientist, KIST Europe, November–December 2026
+* Visiting Research Scientist, KIST Europe (Korea Institute of Science and Technology), November–December 2026
 
 Projects
 ======
