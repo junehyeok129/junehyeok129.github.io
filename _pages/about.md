@@ -13,19 +13,27 @@ I study how to enhance large language models' human-likeness by designing agents
 
 ## Education
 
+**Chung-Ang University**, Seoul, Republic of Korea<br>
+M.S. student<br>
+*September 2026 – Present*
+
 **Chung-Ang University**, Seoul, Republic of Korea  
 B.S. in Department of Artificial Intelligence  
 *March 2023 – February 2026*
 
 ## Experience
 
-**KIST Europe (Korea Institute of Science and Technology)**<br>
+**KIST Europe (Korea Institute of Science and Technology)**, Saarbrücken, Germany<br>
 Visiting Research Scientist<br>
 *November 2026 – December 2026*
 
+**Chung-Ang University**, Seoul, Republic of Korea<br>
+Research Assistant<br>
+*March 2026 – August 2026*
+
 ## News
-- **2026.10** — Our paper on role-playing agents was selected for an **Oral presentation at EMNLP 2026**.
 - **2026.10** — Three papers accepted to **EACL 2027** (3 Findings).
+- **2026.09** — Our paper on role-playing agents was selected for an **Oral presentation at EMNLP 2026**.
 - **2026.08** — Three papers accepted to **EMNLP 2026** (2 Main, 1 Findings).
 - **2026.04** — One paper accepted to **ICML 2026**.
 - **2026.04** — One paper accepted to **ACL 2026 Findings**.
